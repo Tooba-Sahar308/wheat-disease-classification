@@ -102,7 +102,7 @@ The model was initialized using ImageNet pretrained weights and adapted for the 
 
 ---
 
-## 📊 Model Training
+## Model Training
 
 The model was trained using the training dataset and evaluated using a separate validation dataset.
 
@@ -117,7 +117,7 @@ Early stopping and model checkpointing were used to help prevent overfitting and
 
 ---
 
-## 📈 Results
+## Results
 
 The initial ResNet50 baseline achieved the following result on the unseen test dataset:
 
