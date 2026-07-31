@@ -1,6 +1,6 @@
-# 🌾 Wheat Disease Classification Using Deep Learning
+# Wheat Disease Classification Using Deep Learning
 
-## 📌 Project Overview
+##  Project Overview
 
 This project focuses on developing an AI/ML-based system for automated wheat disease classification using Deep Learning and Computer Vision.
 
@@ -10,7 +10,7 @@ The project explores how Deep Learning can be applied to agricultural image clas
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 The main objectives of this project are:
 
@@ -24,7 +24,7 @@ The main objectives of this project are:
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 The dataset contains 14 wheat disease and health classes.
 
@@ -61,7 +61,7 @@ The test set contains 2,100 images in total, with 150 images per class.
 
 ---
 
-## 🛠️ Data Preprocessing
+##  Data Preprocessing
 
 The following preprocessing and augmentation techniques were applied:
 
@@ -78,7 +78,7 @@ Data augmentation was applied to improve model generalization and increase varia
 
 ---
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 ### ResNet50 with Transfer Learning
 
@@ -156,7 +156,7 @@ The more challenging classes were:
 
 ---
 
-## 🔍 Error Analysis
+## Error Analysis
 
 A Confusion Matrix was used to analyze the classification errors and identify which disease classes were frequently confused with each other.
 
